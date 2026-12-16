@@ -57,4 +57,8 @@ This workflow demonstrates how a studio or investment team could:
 - **Evaluate director track records** using a minimum sample-size threshold, avoiding false signal from one-off breakout films
 
 ## Download
-https://github.com/zcthinn/Movies-Data-Analysis/blob/main/notebooks/Movies_Data_Analysis.ipynb to explore interactively.
+[download here](https://github.com/zcthinn/Movies-Data-Analysis/blob/main/notebooks/Movies_Data_Analysis.ipynb) to explore interactively.
+
+---
+
+© 2026 Zar Chi Thinn. Please do not present this work as your own.
